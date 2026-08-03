@@ -1,6 +1,6 @@
 # Verilog Lab
 
-This repository contains my digital design practice and coursework using Verilog HDL.
+A collection of my Verilog HDL coursework and digital design projects completed during my Electrical & Electronic Engineering studies at AUST.
 
 ## Topics
 
